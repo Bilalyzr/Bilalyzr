@@ -1,166 +1,239 @@
 <div align="center">
-  <img align="right" src="https://media.tenor.com/Wp2bBv_M6eAAAAAi/spiderman-swing.gif" width="100" alt="Spider-Man" />
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=1A1B26,7AA2F7,BB9AF7&text=Mohammed%20Bilal%20A&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Junior%20Developer&descSize=18&descAlignY=55&textBg=false&fontFamily=monospace"/>
-  
-  <br/>
-  
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=4000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=650&lines=Simplicity%20scales%20best.;Transforming%20ideas%20into%20scalable%20solutions.;Aspiring%20Full-Stack%20Developer." alt="Typing introduction" />
-  
-  <br/>
-  <a href="https://komarev.com/ghpvc/?username=Bilalyzr">
-    <img src="https://komarev.com/ghpvc/?username=Bilalyzr&label=Profile%20views&color=7AA2F7&style=for-the-badge" alt="Bilalyzr's profile views" />
+
+  <!-- 01. FUTURISTIC AI HERO BANNER -->
+  <img src="./assets/hero-banner.svg" alt="Mohammed Bilal A — AI Developer &amp; Full-Stack Software Engineer" width="100%" />
+
+  <br/><br/>
+
+  <!-- DYNAMIC TERMINAL TYPING STREAM -->
+  <a href="https://github.com/Bilalyzr">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3200&pause=1000&color=00F0FF&center=true&vCenter=true&width=760&height=36&lines=AI+Security+%26+Multi-Agent+Systems+Engineer+%E2%80%A2+Go+%2F+Python+%2F+TS;Building+LLM+Firewalls%2C+K8s+Agents+%26+Resilient+Cloud+Infra;Simplicity+scales+best.+Engineering+systems+with+zero+blind+spots." alt="Typing Introduction" />
   </a>
+
+  <br/>
+
+  <!-- QUICK ACTION & TELEMETRY BAR -->
+  <p>
+    <a href="https://bilalyzr.github.io/Portfolio-/"><img src="https://img.shields.io/badge/Portfolio-0B1120?style=for-the-badge&logo=vercel&logoColor=00F0FF" alt="Portfolio" /></a>
+    <a href="https://www.linkedin.com/in/mohammed-bilal-a-5b5656254/"><img src="https://img.shields.io/badge/LinkedIn-0B1120?style=for-the-badge&logo=linkedin&logoColor=60A5FA" alt="LinkedIn" /></a>
+    <a href="mailto:althafbilal1968@gmail.com"><img src="https://img.shields.io/badge/Email-0B1120?style=for-the-badge&logo=gmail&logoColor=A855F7" alt="Email" /></a>
+    <a href="https://komarev.com/ghpvc/?username=Bilalyzr"><img src="https://komarev.com/ghpvc/?username=Bilalyzr&label=SIGNAL%20VIEWS&color=00F0FF&style=for-the-badge" alt="Bilalyzr's profile views" /></a>
+  </p>
+
 </div>
 
 <br/>
 
+<!-- 02. SYSTEM MANIFEST (TERMINAL HUD) -->
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" alt="Banner" width="100%" />
+  <img src="./assets/terminal-identity.svg" alt="AI Core Terminal Manifest" width="100%" />
 </div>
 
 <br/>
 
-## 🌌 The Matrix (About Me)
-
-> _"Building the future, one line of code at a time."_
-
+<!-- CORE ENGINEERING PILLARS (BENTO GRID) -->
 <table>
   <tr>
-    <td width="60%">
-      <h3>👨‍💻 Who I Am</h3>
-      <p>I am an <b>Aspiring Full-Stack Developer</b> with a profound passion for building scalable, cloud-native web applications. My journey is fueled by a desire to innovate, whether I'm crafting modern User Interfaces or optimizing backend architectures.</p>
-      <ul>
-        <li>⬩➤ <b>Core Stack:</b> React.js, Node.js, Next.js, Firebase</li>
-        <li>⬩➤ <b>Currently Exploring:</b> Android Malware Detection & Modern LMS Integrations</li>
-        <li>⬩➤ <b>Goals:</b> To build enterprise-grade platforms</li>
-      </ul>
+    <td width="50%" valign="top">
+      <h3>🤖 Agentic AI &amp; LLM Guardrails</h3>
+      <p>Architecting multi-agent incident response systems (<b>KubeSentra</b>), offline-first 9-layer AI QA gates (<b>Proctor</b>), and dual-layer LLM security proxies (<b>Orthrus</b>).</p>
     </td>
-    <td width="40%">
-      <h3>🧠 My Focus Areas</h3>
-      <ul>
-        <li>⬩➤ <b>Full-Stack Web Dev</b></li>
-        <li>⬩➤ <b>AI/Machine Learning</b></li>
-        <li>⬩➤ <b>Cloud Architecture</b></li>
-        <li>⬩➤ <b>Cybersecurity</b></li>
-      </ul>
+    <td width="50%" valign="top">
+      <h3>🛡️ Offensive &amp; Defensive Security</h3>
+      <p>Building policy-enforced vulnerability discovery platforms (<b>ScopeGraph X</b>), behavioral zero-trust engines, and hash-verified ransomware recovery tooling (<b>CleanPoint</b>).</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚡ Distributed Cloud &amp; Observability</h3>
+      <p>Engineering low-latency Go and Python infrastructure including self-monitoring distributed health systems (<b>UptimeX</b>), Dockerized services, and Kubernetes workflows.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌐 Full-Stack Product Engineering</h3>
+      <p>Crafting responsive, production-oriented interfaces and APIs with <b>React, Next.js, TypeScript, FastAPI, and Node.js</b> designed for clarity and scale.</p>
     </td>
   </tr>
 </table>
 
-<br/>
+<div align="center">
+  <img src="./assets/cyber-divider.svg" alt="" width="100%" />
+</div>
 
-## ⚡ Tech Arsenal
+## 🚀 Pinned AI &amp; Systems Missions
 
 <div align="center">
   <table>
     <tr>
-      <td align="center" width="25%">
-        <h3>💻 Languages</h3>
-        <br/>
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" />&nbsp;
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="40" />&nbsp;
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" />&nbsp;
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40" />&nbsp;
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="40" />
+      <td width="33%" valign="top">
+        <h3>🛡️ Orthrus</h3>
+        <p><b>Dual-Layer AI Firewall &amp; Zero-Trust</b></p>
+        <p>Real-time security proxy inspecting LLM prompts and responses to block prompt injections, jailbreaks, RAG poisoning, and data exfiltration.</p>
+        <p><code>Python</code> • <code>FastAPI</code> • <code>Node.js</code></p>
+        <a href="https://github.com/Bilalyzr/-Dual-Layer-Firewalls-">
+          <img src="https://img.shields.io/badge/Explore_Repo-0B1120?style=for-the-badge&logo=github&logoColor=00F0FF" alt="Orthrus Repository" />
+        </a>
       </td>
-      <td align="center" width="25%">
-        <h3>🎨 Frontend</h3>
-        <br/>
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" />&nbsp;
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="40" />&nbsp;
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="40" />&nbsp;
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" />&nbsp;
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" />
+      <td width="33%" valign="top">
+        <h3>🤖 KubeSentra</h3>
+        <p><b>Multi-Agent K8s Incident Response</b></p>
+        <p>AI-powered multi-agent Kubernetes incident investigation and remediation system enforcing strict human-in-the-loop approval.</p>
+        <p><code>Python</code> • <code>LangGraph</code> • <code>FastAPI</code></p>
+        <a href="https://github.com/Bilalyzr/KubeSentra-Incident-Response-Agent">
+          <img src="https://img.shields.io/badge/Explore_Repo-0B1120?style=for-the-badge&logo=github&logoColor=A855F7" alt="KubeSentra Repository" />
+        </a>
       </td>
-      <td align="center" width="25%">
-        <h3>⚙️ Backend & DB</h3>
-        <br/>
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="40" />&nbsp;
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" width="40" />&nbsp;
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="40" />&nbsp;
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="40" />&nbsp;
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" width="40" />
+      <td width="33%" valign="top">
+        <h3>🧪 Proctor</h3>
+        <p><b>9-Layer AI QA Testing Framework</b></p>
+        <p>Offline-first AI quality assurance engine with statistical pass/fail gates, runtime guardrails, and human-owned release sign-off.</p>
+        <p><code>Python</code> • <code>AI QA</code> • <code>Guardrails</code></p>
+        <a href="https://github.com/Bilalyzr/Proctor-Testing-Framework">
+          <img src="https://img.shields.io/badge/Explore_Repo-0B1120?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Proctor Repository" />
+        </a>
       </td>
-      <td align="center" width="25%">
-        <h3>☁️ DevOps & Tools</h3>
-        <br/>
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="40" />&nbsp;
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="40" />&nbsp;
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" width="40" />&nbsp;
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" />&nbsp;
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="40" />
+    </tr>
+    <tr>
+      <td width="33%" valign="top">
+        <h3>🕸️ ScopeGraph X</h3>
+        <p><b>Scope-Controlled Security Platform</b></p>
+        <p>Enterprise vulnerability discovery and security research platform with policy-gated egress, budget controls, and SSRF/DNS rebinding defenses.</p>
+        <p><code>TypeScript</code> • <code>Security</code> • <code>Policy</code></p>
+        <a href="https://github.com/Bilalyzr/ScopeGraph-X">
+          <img src="https://img.shields.io/badge/Explore_Repo-0B1120?style=for-the-badge&logo=github&logoColor=00F0FF" alt="ScopeGraph X Repository" />
+        </a>
+      </td>
+      <td width="33%" valign="top">
+        <h3>🔐 CleanPoint</h3>
+        <p><b>Ransomware Recovery Prototype</b></p>
+        <p>Defensive recovery analysis engine selecting the newest defensible recovery point — or abstaining — before hash-verified sandbox restore.</p>
+        <p><code>Go</code> • <code>React</code> • <code>TypeScript</code></p>
+        <a href="https://github.com/Bilalyzr/CleanPoint-ransomware-recovery">
+          <img src="https://img.shields.io/badge/Explore_Repo-0B1120?style=for-the-badge&logo=github&logoColor=A855F7" alt="CleanPoint Repository" />
+        </a>
+      </td>
+      <td width="33%" valign="top">
+        <h3>📡 UptimeX</h3>
+        <p><b>Distributed Monitoring Platform</b></p>
+        <p>Distributed health &amp; uptime engine probing endpoints, isolating slow targets, filtering transient blips, and self-monitoring against blind spots.</p>
+        <p><code>Go</code> • <code>Distributed</code> • <code>Observability</code></p>
+        <a href="https://github.com/Bilalyzr/UptimeX-Monitoring-Platform">
+          <img src="https://img.shields.io/badge/Explore_Repo-0B1120?style=for-the-badge&logo=github&logoColor=38BDF8" alt="UptimeX Repository" />
+        </a>
       </td>
     </tr>
   </table>
 </div>
 
-<br/>
-
-## 🏆 GitHub Trophies & Stats
-
 <div align="center">
-  <img src="https://trophy.ryglcloud.net/?username=Bilalyzr&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="GitHub Trophies" />
-  <br/>
-  <br/>
-  <a href="https://github.com/Bilalyzr">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Bilalyzr&show_icons=true&cache_seconds=7200&layout=compact&theme=tokyonight&border_radius=10" alt="GitHub Stats" />
-  </a>
-  <a href="https://github.com/Bilalyzr">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Bilalyzr&langs_count=8&layout=compact&theme=tokyonight&border_radius=10" alt="Top Languages" />
-  </a>
-  <br/>
-  <br/>
-  <a href="https://github.com/Bilalyzr">
-    <img src="https://streak-stats.demolab.com/?user=Bilalyzr&theme=tokyonight&hide_border=true&border_radius=10&cache_seconds=86400" alt="GitHub Streak" width="80%" />
-  </a>
+  <img src="./assets/cyber-divider.svg" alt="" width="100%" />
 </div>
 
-<br/>
+## ⚡ Neural Tech Matrix
 
-## 🚀 Featured Missions
-
-<!-- Replace the links below with the actual links to your repositories! -->
 <div align="center">
   <table>
     <tr>
-      <td align="center" width="33%">
-        <h3>🗺 Nexora</h3>
-        <p>Premium Industrial Platform</p>
-        <a href="https://github.com/Bilalyzr"><img src="https://img.shields.io/badge/View_Project-1A1B26?style=for-the-badge&logo=github&logoColor=7AA2F7" alt="Nexora"/></a>
+      <th align="center" width="22%">Architecture Layer</th>
+      <th align="left" width="78%">Core Technologies &amp; Tooling</th>
+    </tr>
+    <tr>
+      <td align="center"><b>AI &amp; Orchestration</b></td>
+      <td>
+        <img src="https://img.shields.io/badge/LangGraph-0B1120?style=for-the-badge&logo=langchain&logoColor=00F0FF" alt="LangGraph" />
+        <img src="https://img.shields.io/badge/FastAPI-0B1120?style=for-the-badge&logo=fastapi&logoColor=10B981" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/LLM_Guardrails-0B1120?style=for-the-badge&logo=openai&logoColor=A855F7" alt="LLM Guardrails" />
+        <img src="https://img.shields.io/badge/Multi--Agent_Systems-0B1120?style=for-the-badge&logo=probot&logoColor=38BDF8" alt="Multi-Agent Systems" />
       </td>
-      <td align="center" width="33%">
-        <h3>🏭 SIPCOT</h3>
-        <p>Admin Dashboard & Cloud Sync</p>
-        <a href="https://github.com/Bilalyzr"><img src="https://img.shields.io/badge/View_Project-1A1B26?style=for-the-badge&logo=github&logoColor=7AA2F7" alt="SIPCOT"/></a>
+    </tr>
+    <tr>
+      <td align="center"><b>Languages</b></td>
+      <td>
+        <img src="https://img.shields.io/badge/Python-0B1120?style=for-the-badge&logo=python&logoColor=00F0FF" alt="Python" />
+        <img src="https://img.shields.io/badge/Go-0B1120?style=for-the-badge&logo=go&logoColor=38BDF8" alt="Go" />
+        <img src="https://img.shields.io/badge/TypeScript-0B1120?style=for-the-badge&logo=typescript&logoColor=60A5FA" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/JavaScript-0B1120?style=for-the-badge&logo=javascript&logoColor=FACC15" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/Java-0B1120?style=for-the-badge&logo=openjdk&logoColor=F97316" alt="Java" />
+        <img src="https://img.shields.io/badge/C++-0B1120?style=for-the-badge&logo=cplusplus&logoColor=38BDF8" alt="C++" />
       </td>
-      <td align="center" width="33%">
-        <h3>🌌 Hexoria</h3>
-        <p>Next-Gen User Interfaces</p>
-        <a href="https://github.com/Bilalyzr"><img src="https://img.shields.io/badge/View_Project-1A1B26?style=for-the-badge&logo=github&logoColor=7AA2F7" alt="Hexoria"/></a>
+    </tr>
+    <tr>
+      <td align="center"><b>Frontend &amp; UI</b></td>
+      <td>
+        <img src="https://img.shields.io/badge/React-0B1120?style=for-the-badge&logo=react&logoColor=00F0FF" alt="React" />
+        <img src="https://img.shields.io/badge/Next.js-0B1120?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" />
+        <img src="https://img.shields.io/badge/Tailwind_CSS-0B1120?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
+        <img src="https://img.shields.io/badge/HTML5-0B1120?style=for-the-badge&logo=html5&logoColor=F97316" alt="HTML5" />
+        <img src="https://img.shields.io/badge/CSS3-0B1120?style=for-the-badge&logo=css3&logoColor=60A5FA" alt="CSS3" />
+      </td>
+    </tr>
+    <tr>
+      <td align="center"><b>Backend &amp; Data</b></td>
+      <td>
+        <img src="https://img.shields.io/badge/Node.js-0B1120?style=for-the-badge&logo=nodedotjs&logoColor=10B981" alt="Node.js" />
+        <img src="https://img.shields.io/badge/Express.js-0B1120?style=for-the-badge&logo=express&logoColor=E2E8F0" alt="Express.js" />
+        <img src="https://img.shields.io/badge/PostgreSQL-0B1120?style=for-the-badge&logo=postgresql&logoColor=60A5FA" alt="PostgreSQL" />
+        <img src="https://img.shields.io/badge/MongoDB-0B1120?style=for-the-badge&logo=mongodb&logoColor=10B981" alt="MongoDB" />
+        <img src="https://img.shields.io/badge/Firebase-0B1120?style=for-the-badge&logo=firebase&logoColor=FBBF24" alt="Firebase" />
+      </td>
+    </tr>
+    <tr>
+      <td align="center"><b>Cloud &amp; Infra</b></td>
+      <td>
+        <img src="https://img.shields.io/badge/Kubernetes-0B1120?style=for-the-badge&logo=kubernetes&logoColor=60A5FA" alt="Kubernetes" />
+        <img src="https://img.shields.io/badge/Docker-0B1120?style=for-the-badge&logo=docker&logoColor=38BDF8" alt="Docker" />
+        <img src="https://img.shields.io/badge/AWS-0B1120?style=for-the-badge&logo=amazonaws&logoColor=F59E0B" alt="AWS" />
+        <img src="https://img.shields.io/badge/Google_Cloud-0B1120?style=for-the-badge&logo=googlecloud&logoColor=60A5FA" alt="Google Cloud" />
+        <img src="https://img.shields.io/badge/Git-0B1120?style=for-the-badge&logo=git&logoColor=F97316" alt="Git" />
       </td>
     </tr>
   </table>
 </div>
 
-<br/>
+<div align="center">
+  <img src="./assets/cyber-divider.svg" alt="" width="100%" />
+</div>
 
-## 📈 Contribution Graph
+## 📊 Live System Telemetry
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/czl9707/gh-space-shooter/main/example.gif" alt="Space shooter contribution graph" width="100%" />
-  
-  <!-- Want a cooler graph? Look into setting up the GitHub Snake animation! -->
+  <a href="https://github.com/Bilalyzr">
+    <img height="175" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Bilalyzr&show_icons=true&cache_seconds=7200&hide_border=true&bg_color=0B1120&title_color=00F0FF&icon_color=A855F7&text_color=E2E8F0&border_radius=12" alt="Bilalyzr GitHub Stats" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/Bilalyzr">
+    <img height="175" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Bilalyzr&langs_count=8&layout=compact&hide_border=true&bg_color=0B1120&title_color=00F0FF&text_color=E2E8F0&border_radius=12" alt="Bilalyzr Top Languages" />
+  </a>
+
+  <br/><br/>
+
+  <a href="https://github.com/Bilalyzr">
+    <img src="https://streak-stats.demolab.com/?user=Bilalyzr&hide_border=true&background=0B1120&stroke=1E293B&ring=00F0FF&fire=A855F7&currStreakLabel=00F0FF&sideLabels=E2E8F0&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=94A3B8&border_radius=12&cache_seconds=86400" alt="Bilalyzr GitHub Streak" width="68%" />
+  </a>
+
+  <br/><br/>
+
+  <a href="https://github.com/Bilalyzr">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Bilalyzr&bg_color=0B1120&color=94A3B8&line=00F0FF&point=A855F7&area=true&area_color=00F0FF&hide_border=true&radius=12" alt="Bilalyzr Contribution Activity Graph" width="96%" />
+  </a>
 </div>
 
 <br/>
 
-## 📡 Connect With Me
+<div align="center">
+  <img src="./assets/cyber-divider.svg" alt="" width="100%" />
+</div>
+
+## 📡 Open Transmission
 
 <div align="center">
-  <p><i>If you'd like to collaborate, talk tech, or just say hi, feel free to reach out!</i></p>
+  <p><i>Open to AI security research, multi-agent systems engineering, distributed backend architecture, and innovative collaborations.</i></p>
+  <p>
+    <a href="https://bilalyzr.github.io/Portfolio-/"><img src="https://img.shields.io/badge/Explore_Portfolio-0B1120?style=for-the-badge&logo=vercel&logoColor=00F0FF" alt="Portfolio" /></a>&nbsp;
+    <a href="https://www.linkedin.com/in/mohammed-bilal-a-5b5656254/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0B1120?style=for-the-badge&logo=linkedin&logoColor=60A5FA" alt="LinkedIn" /></a>&nbsp;
+    <a href="mailto:althafbilal1968@gmail.com"><img src="https://img.shields.io/badge/Send_Transmission-0B1120?style=for-the-badge&logo=gmail&logoColor=A855F7" alt="Email" /></a>
+  </p>
+
   <br/>
-  <a href="https://www.linkedin.com/in/mohammed-bilal-a-5b5656254/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;&nbsp;
-  <a href="mailto:althafbilal1968@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>&nbsp;&nbsp;
-  <a href="https://bilalyzr.github.io/Portfolio-/"><img src="https://img.shields.io/badge/Portfolio-20232a?style=for-the-badge&logo=About.me&logoColor=7AA2F7" alt="Portfolio"/></a>
-  <br/>
+
+  <img src="./assets/footer-wave.svg" alt="" width="100%" />
 </div>
