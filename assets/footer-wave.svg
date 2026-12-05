@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 110" width="100%" role="presentation">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 116" width="100%" role="presentation">
   <defs>
-    <linearGradient id="footer-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#050811"/>
-      <stop offset="50%" stop-color="#0F172A"/>
-      <stop offset="100%" stop-color="#110E24"/>
+    <linearGradient id="void-footer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#05070A"/>
+      <stop offset="50%" stop-color="#0A1428"/>
+      <stop offset="100%" stop-color="#0D071A"/>
     </linearGradient>
-    <linearGradient id="wave-stroke" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.7"/>
-      <stop offset="50%" stop-color="#60A5FA" stop-opacity="0.8"/>
-      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.7"/>
+    <linearGradient id="orbital-arc" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D2FF" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#FFD700" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#BD00FF" stop-opacity="0.8"/>
     </linearGradient>
   </defs>
 
@@ -18,10 +18,18 @@
     }
   </style>
 
-  <path d="M0,36 C240,84 420,4 640,40 C860,76 1020,16 1200,44 L1200,110 L0,110 Z" fill="url(#footer-grad)"/>
-  <path d="M0,36 C240,84 420,4 640,40 C860,76 1020,16 1200,44" fill="none" stroke="url(#wave-stroke)" stroke-width="2"/>
+  <path d="M0,42 Q600,2 1200,42 L1200,116 L0,116 Z" fill="url(#void-footer)"/>
+  <path d="M0,42 Q600,2 1200,42" fill="none" stroke="url(#orbital-arc)" stroke-width="2"/>
 
-  <text x="600" y="84" text-anchor="middle" class="mono" font-size="12" fill="#94A3B8" letter-spacing="1.2">
-    // DESIGNED FOR CLARITY, SCALE &amp; INTELLIGENCE — MOHAMMED BILAL A
+  <!-- Subtle Star Accents -->
+  <circle cx="210" cy="58" r="1.3" fill="#00FFFF" opacity="0.7"/>
+  <circle cx="990" cy="58" r="1.3" fill="#BD00FF" opacity="0.7"/>
+  <circle cx="600" cy="22" r="3" fill="#FFD700"/>
+
+  <text x="600" y="76" text-anchor="middle" class="mono" font-size="12" fill="#FFFFFF" letter-spacing="1.6">
+    &gt;_ DVLPR // MOHAMMED BILAL A · THE GALAXY PORTFOLIO
+  </text>
+  <text x="600" y="96" text-anchor="middle" class="mono" font-size="10.5" fill="#B3C5EF" letter-spacing="1.1">
+    SYS ONLINE · 11.66°N, 78.14°E · STELLAR TRAJECTORY ACTIVE
   </text>
 </svg>

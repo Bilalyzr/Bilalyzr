@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 24" width="100%" role="presentation">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 26" width="100%" role="presentation">
   <defs>
-    <linearGradient id="div-line" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0"/>
-      <stop offset="25%" stop-color="#00F0FF" stop-opacity="0.45"/>
-      <stop offset="50%" stop-color="#A855F7" stop-opacity="0.85"/>
-      <stop offset="75%" stop-color="#00F0FF" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#00F0FF" stop-opacity="0"/>
+    <linearGradient id="galaxy-div" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D2FF" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#00D2FF" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#FFD700" stop-opacity="0.85"/>
+      <stop offset="75%" stop-color="#BD00FF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#BD00FF" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <line x1="40" y1="12" x2="1160" y2="12" stroke="url(#div-line)" stroke-width="1.5"/>
-  <polygon points="600,6 606,12 600,18 594,12" fill="#00F0FF" opacity="0.9"/>
-  <circle cx="576" cy="12" r="2" fill="#A855F7" opacity="0.8"/>
-  <circle cx="624" cy="12" r="2" fill="#A855F7" opacity="0.8"/>
+  <line x1="36" y1="13" x2="1164" y2="13" stroke="url(#galaxy-div)" stroke-width="1.5"/>
+  <polygon points="600,6 607,13 600,20 593,13" fill="#FFD700"/>
+  <circle cx="570" cy="13" r="2.2" fill="#00FFFF"/>
+  <circle cx="630" cy="13" r="2.2" fill="#BD00FF"/>
 </svg>

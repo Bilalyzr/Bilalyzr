@@ -1,176 +1,235 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" role="img" aria-label="Mohammed Bilal A — AI &amp; Full-Stack Software Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="100%" role="img" aria-label="Mohammed Bilal A — DVLPR Galaxy Portfolio">
   <defs>
-    <!-- Deep Space Obsidian Gradient -->
-    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#050811"/>
-      <stop offset="50%" stop-color="#0B1120"/>
-      <stop offset="100%" stop-color="#110E24"/>
+    <!-- Deep Space Void Background -->
+    <linearGradient id="space-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05070A"/>
+      <stop offset="55%" stop-color="#080E1C"/>
+      <stop offset="100%" stop-color="#0D071A"/>
     </linearGradient>
 
-    <!-- Neon Cyan-to-Violet Accent Gradient -->
-    <linearGradient id="neon-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00F0FF"/>
-      <stop offset="50%" stop-color="#60A5FA"/>
-      <stop offset="100%" stop-color="#A855F7"/>
+    <!-- Galaxy Neon Gradient -->
+    <linearGradient id="galaxy-neon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D2FF"/>
+      <stop offset="50%" stop-color="#00FFFF"/>
+      <stop offset="100%" stop-color="#BD00FF"/>
     </linearGradient>
 
-    <!-- Subtle Card Glass Highlight -->
-    <linearGradient id="glass-border" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.45"/>
-      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.15"/>
-      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.45"/>
+    <!-- HUD Border Gradient -->
+    <linearGradient id="hud-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00D2FF" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#FFD700" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#BD00FF" stop-opacity="0.55"/>
     </linearGradient>
 
-    <!-- Ambient Glows -->
-    <radialGradient id="glow-cyan" cx="22%" cy="28%" r="42%">
-      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#00F0FF" stop-opacity="0"/>
+    <!-- Solar Core Radial Glow -->
+    <radialGradient id="sun-core" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF7CC"/>
+      <stop offset="35%" stop-color="#FFD700"/>
+      <stop offset="75%" stop-color="#FF8C00" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#FF6B00" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glow-violet" cx="82%" cy="72%" r="45%">
-      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    <radialGradient id="sun-corona" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFD700" stop-opacity="0.32"/>
+      <stop offset="60%" stop-color="#BD00FF" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#05070A" stop-opacity="0"/>
     </radialGradient>
 
-    <!-- Perspective Cyber Grid Pattern -->
-    <pattern id="cyber-grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.7" stroke-opacity="0.45"/>
+    <!-- Nebula Ambient Glows -->
+    <radialGradient id="nebula-blue" cx="20%" cy="30%" r="45%">
+      <stop offset="0%" stop-color="#00D2FF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#00D2FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nebula-purple" cx="82%" cy="55%" r="46%">
+      <stop offset="0%" stop-color="#BD00FF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#BD00FF" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Subtle Holographic Grid -->
+    <pattern id="holo-grid" width="38" height="38" patternUnits="userSpaceOnUse">
+      <path d="M 38 0 L 0 0 0 38" fill="none" stroke="#00D2FF" stroke-width="0.6" stroke-opacity="0.09"/>
     </pattern>
 
-    <!-- Soft Glow Filter -->
-    <filter id="soft-glow" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="3" result="blur"/>
+    <!-- Soft Neon Glow -->
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.2" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
 
-    <clipPath id="card-clip">
-      <rect x="2" y="2" width="1196" height="316" rx="18"/>
+    <clipPath id="frame-clip">
+      <rect x="2" y="2" width="1196" height="336" rx="18"/>
     </clipPath>
   </defs>
 
   <style>
-    .title {
-      font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    .display {
+      font-family: 'Montserrat', 'Segoe UI', system-ui, -apple-system, sans-serif;
       font-weight: 800;
-      letter-spacing: 1.5px;
-      fill: #F8FAFC;
+      letter-spacing: 1.4px;
+      fill: #FFFFFF;
     }
-    .subtitle {
-      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
-      font-weight: 500;
-      letter-spacing: 0.6px;
-      fill: #94A3B8;
+    .subcopy {
+      font-family: 'Space Grotesk', 'Segoe UI', system-ui, sans-serif;
+      font-weight: 400;
+      fill: #B3C5EF;
     }
     .mono {
-      font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace;
     }
-    .pulse-dot {
-      animation: pulse 2.2s ease-in-out infinite;
+    .blink {
+      animation: blink 1.1s step-end infinite;
     }
-    .node-pulse {
-      animation: nodeGlow 3.6s ease-in-out infinite;
+    .twinkle-a {
+      animation: twinkle 3.2s ease-in-out infinite;
     }
-    .node-pulse-delay {
-      animation: nodeGlow 3.6s ease-in-out 1.8s infinite;
+    .twinkle-b {
+      animation: twinkle 4.4s ease-in-out 1.4s infinite;
     }
-    .data-stream {
-      stroke-dasharray: 10 14;
-      animation: stream 4s linear infinite;
+    .sat-blink {
+      animation: satPulse 1.2s ease-in-out infinite;
     }
-    .scan-line {
-      animation: scan 6s ease-in-out infinite;
+    .orbit-spin-slow {
+      transform-origin: 985px 175px;
+      animation: spinSlow 24s linear infinite;
     }
-    @keyframes pulse {
+    .orbit-spin-med {
+      transform-origin: 985px 175px;
+      animation: spinSlow 16s linear infinite reverse;
+    }
+    .orbit-spin-fast {
+      transform-origin: 985px 175px;
+      animation: spinSlow 11s linear infinite;
+    }
+    @keyframes blink {
       0%, 100% { opacity: 1; }
-      50% { opacity: 0.35; }
+      50% { opacity: 0; }
     }
-    @keyframes nodeGlow {
-      0%, 100% { opacity: 0.95; transform: scale(1); }
-      50% { opacity: 0.45; }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.9; }
+      50% { opacity: 0.25; }
     }
-    @keyframes stream {
-      from { stroke-dashoffset: 48; }
-      to { stroke-dashoffset: 0; }
+    @keyframes satPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.15; }
     }
-    @keyframes scan {
-      0%, 100% { transform: translateY(0px); opacity: 0.15; }
-      50% { transform: translateY(220px); opacity: 0.35; }
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
     }
   </style>
 
-  <!-- Main Card Base -->
-  <g clip-path="url(#card-clip)">
-    <rect x="2" y="2" width="1196" height="316" rx="18" fill="url(#bg-grad)"/>
-    <rect x="2" y="2" width="1196" height="316" rx="18" fill="url(#cyber-grid)"/>
-    <rect x="2" y="2" width="1196" height="316" rx="18" fill="url(#glow-cyan)"/>
-    <rect x="2" y="2" width="1196" height="316" rx="18" fill="url(#glow-violet)"/>
+  <g clip-path="url(#frame-clip)">
+    <!-- Deep Space Canvas -->
+    <rect x="2" y="2" width="1196" height="336" rx="18" fill="url(#space-bg)"/>
+    <rect x="2" y="2" width="1196" height="336" rx="18" fill="url(#holo-grid)"/>
+    <rect x="2" y="2" width="1196" height="336" rx="18" fill="url(#nebula-blue)"/>
+    <rect x="2" y="2" width="1196" height="336" rx="18" fill="url(#nebula-purple)"/>
 
-    <!-- Subtle Scanning Horizon Line -->
-    <rect class="scan-line" x="0" y="30" width="1200" height="2" fill="url(#neon-grad)" opacity="0.2"/>
+    <!-- Starfield -->
+    <g fill="#FFFFFF">
+      <circle class="twinkle-a" cx="88" cy="92" r="1.2" opacity="0.7"/>
+      <circle class="twinkle-b" cx="195" cy="48" r="1" opacity="0.6"/>
+      <circle class="twinkle-a" cx="342" cy="72" r="1.4" opacity="0.8"/>
+      <circle class="twinkle-b" cx="490" cy="44" r="1.1" opacity="0.5"/>
+      <circle class="twinkle-a" cx="620" cy="86" r="1.3" opacity="0.75"/>
+      <circle class="twinkle-b" cx="735" cy="54" r="1.5" opacity="0.8"/>
+      <circle class="twinkle-a" cx="775" cy="142" r="1" opacity="0.6"/>
+      <circle class="twinkle-b" cx="715" cy="272" r="1.2" opacity="0.65"/>
+      <circle class="twinkle-a" cx="560" cy="298" r="1.1" opacity="0.55"/>
+      <circle class="twinkle-b" cx="1142" cy="88" r="1.3" opacity="0.7"/>
+      <circle class="twinkle-a" cx="1128" cy="276" r="1.4" opacity="0.75"/>
+      <circle class="twinkle-b" cx="845" cy="296" r="1.1" opacity="0.6"/>
+      <circle cx="420" cy="265" r="0.9" fill="#00FFFF" opacity="0.6"/>
+      <circle cx="678" cy="192" r="1" fill="#FFD700" opacity="0.55"/>
+    </g>
 
-    <!-- Top HUD Bar -->
-    <rect x="44" y="32" width="238" height="28" rx="14" fill="#0F172A" stroke="#00F0FF" stroke-opacity="0.35" stroke-width="1"/>
-    <circle class="pulse-dot" cx="62" cy="46" r="4" fill="#10B981" filter="url(#soft-glow)"/>
-    <text x="76" y="50" class="mono" font-size="11.5" fill="#E2E8F0" letter-spacing="1.2">SYS://AI_CORE_ONLINE</text>
+    <!-- HUD Corner Brackets -->
+    <path d="M 22 42 L 22 22 L 42 22" fill="none" stroke="#00D2FF" stroke-width="2" stroke-opacity="0.75"/>
+    <path d="M 1158 22 L 1178 22 L 1178 42" fill="none" stroke="#BD00FF" stroke-width="2" stroke-opacity="0.75"/>
+    <path d="M 22 298 L 22 318 L 42 318" fill="none" stroke="#00D2FF" stroke-width="2" stroke-opacity="0.75"/>
+    <path d="M 1158 318 L 1178 318 L 1178 298" fill="none" stroke="#BD00FF" stroke-width="2" stroke-opacity="0.75"/>
 
-    <text x="1152" y="50" text-anchor="end" class="mono" font-size="11.5" fill="#64748B" letter-spacing="1">GITHUB // BILALYZR</text>
+    <!-- Top Brand Logo: >_ DVLPR -->
+    <g transform="translate(46, 36)">
+      <rect x="0" y="0" width="32" height="28" rx="6" fill="#0A1428" stroke="#00D2FF" stroke-width="1.3"/>
+      <text x="6" y="19" class="mono" font-size="14" font-weight="700" fill="#00FFFF">&gt;</text>
+      <text x="15" y="19" class="mono blink" font-size="14" font-weight="700" fill="#FFD700">_</text>
+      <text x="44" y="20" class="display" font-size="17" letter-spacing="3.5" fill="#FFFFFF">DVLPR</text>
+      <text x="128" y="19" class="mono" font-size="11" fill="#00D2FF" opacity="0.85">// THE GALAXY PROFILE</text>
+    </g>
 
-    <!-- Right-Side Neural Mesh Constellation -->
-    <g transform="translate(830, 62)" opacity="0.95">
-      <!-- Mesh Connections -->
-      <line x1="60" y1="95" x2="145" y2="42" stroke="#38BDF8" stroke-width="1.2" stroke-opacity="0.4"/>
-      <line x1="60" y1="95" x2="155" y2="112" stroke="#00F0FF" stroke-width="1.4" stroke-opacity="0.55" class="data-stream"/>
-      <line x1="60" y1="95" x2="135" y2="178" stroke="#818CF8" stroke-width="1.2" stroke-opacity="0.4"/>
-      <line x1="145" y1="42" x2="245" y2="68" stroke="#60A5FA" stroke-width="1.2" stroke-opacity="0.45" class="data-stream"/>
-      <line x1="145" y1="42" x2="155" y2="112" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.3"/>
-      <line x1="155" y1="112" x2="245" y2="68" stroke="#A855F7" stroke-width="1.3" stroke-opacity="0.5"/>
-      <line x1="155" y1="112" x2="250" y2="152" stroke="#00F0FF" stroke-width="1.3" stroke-opacity="0.5" class="data-stream"/>
-      <line x1="135" y1="178" x2="250" y2="152" stroke="#A855F7" stroke-width="1.2" stroke-opacity="0.45"/>
-      <line x1="245" y1="68" x2="315" y2="110" stroke="#C084FC" stroke-width="1.4" stroke-opacity="0.55"/>
-      <line x1="250" y1="152" x2="315" y2="110" stroke="#38BDF8" stroke-width="1.4" stroke-opacity="0.55"/>
+    <!-- Top Right Telemetry Pill -->
+    <g transform="translate(888, 36)">
+      <rect x="0" y="0" width="266" height="28" rx="14" fill="#0A1428" stroke="#00D2FF" stroke-opacity="0.38" stroke-width="1"/>
+      <circle class="sat-blink" cx="18" cy="14" r="3.5" fill="#00FFFF" filter="url(#glow)"/>
+      <text x="31" y="18" class="mono" font-size="11" fill="#B3C5EF" letter-spacing="0.8">SYS ONLINE · 11.66°N, 78.14°E</text>
+    </g>
 
-      <!-- Outer Node Rings -->
-      <circle cx="60" cy="95" r="14" fill="none" stroke="#00F0FF" stroke-opacity="0.25" stroke-width="1"/>
-      <circle cx="155" cy="112" r="18" fill="none" stroke="#A855F7" stroke-opacity="0.3" stroke-width="1"/>
-      <circle cx="315" cy="110" r="15" fill="none" stroke="#00F0FF" stroke-opacity="0.3" stroke-width="1"/>
+    <!-- Right-Side Orbital Solar System -->
+    <g>
+      <!-- Corona Glow -->
+      <circle cx="985" cy="175" r="140" fill="url(#sun-corona)"/>
 
-      <!-- Neural Nodes -->
-      <circle class="node-pulse" cx="60" cy="95" r="5.5" fill="#00F0FF" filter="url(#soft-glow)"/>
-      <circle class="node-pulse-delay" cx="145" cy="42" r="4.5" fill="#60A5FA"/>
-      <circle class="node-pulse" cx="155" cy="112" r="6.5" fill="#A855F7" filter="url(#soft-glow)"/>
-      <circle class="node-pulse-delay" cx="135" cy="178" r="4.5" fill="#818CF8"/>
-      <circle class="node-pulse" cx="245" cy="68" r="5" fill="#38BDF8"/>
-      <circle class="node-pulse-delay" cx="250" cy="152" r="5" fill="#C084FC"/>
-      <circle class="node-pulse" cx="315" cy="110" r="6" fill="#00F0FF" filter="url(#soft-glow)"/>
+      <!-- Concentric Orbits -->
+      <circle cx="985" cy="175" r="56" fill="none" stroke="#00D2FF" stroke-width="1" stroke-opacity="0.32" stroke-dasharray="4 4"/>
+      <circle cx="985" cy="175" r="90" fill="none" stroke="#B3C5EF" stroke-width="1" stroke-opacity="0.22"/>
+      <circle cx="985" cy="175" r="126" fill="none" stroke="#BD00FF" stroke-width="1.1" stroke-opacity="0.3" stroke-dasharray="6 5"/>
 
-      <!-- Subtle AI Node Labels -->
-      <text x="42" y="124" class="mono" font-size="9.5" fill="#64748B">INPUT</text>
-      <text x="136" y="142" class="mono" font-size="9.5" fill="#94A3B8">CORE</text>
-      <text x="294" y="140" class="mono" font-size="9.5" fill="#64748B">DEPLOY</text>
+      <!-- Golden Sun Core -->
+      <circle cx="985" cy="175" r="34" fill="url(#sun-core)" filter="url(#glow)"/>
+      <circle cx="985" cy="175" r="21" fill="#FFD700"/>
+      <text x="985" y="179" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#05070A">CORE</text>
+
+      <!-- Orbit 1: Ice-Blue React Planet -->
+      <g class="orbit-spin-fast">
+        <circle cx="985" cy="119" r="9" fill="#00D2FF" filter="url(#glow)"/>
+        <circle cx="985" cy="119" r="13" fill="none" stroke="#00FFFF" stroke-opacity="0.4" stroke-width="1"/>
+      </g>
+
+      <!-- Orbit 2: Purple AI / Python Planet + Ring -->
+      <g class="orbit-spin-med">
+        <circle cx="1075" cy="175" r="11" fill="#BD00FF" filter="url(#glow)"/>
+        <ellipse cx="1075" cy="175" rx="19" ry="5.5" transform="rotate(-22 1075 175)" fill="none" stroke="#FFD700" stroke-width="1.3" stroke-opacity="0.8"/>
+      </g>
+
+      <!-- Orbit 3: Cyan Go/Node Planet + Blinking Red Satellite -->
+      <g class="orbit-spin-slow">
+        <circle cx="859" cy="175" r="10" fill="#00FFFF"/>
+        <circle cx="985" cy="301" r="6.5" fill="#10B981"/>
+        <circle class="sat-blink" cx="1074" cy="86" r="3" fill="#FF3030" filter="url(#glow)"/>
+      </g>
     </g>
 
     <!-- Primary Hero Typography -->
-    <text x="44" y="136" class="title" font-size="48">MOHAMMED BILAL A</text>
-    <rect x="44" y="152" width="160" height="3.5" rx="2" fill="url(#neon-grad)" filter="url(#soft-glow)"/>
+    <text x="46" y="138" class="display" font-size="48">MOHAMMED BILAL A</text>
+    <rect x="46" y="153" width="180" height="3.5" rx="2" fill="url(#galaxy-neon)" filter="url(#glow)"/>
 
-    <text x="44" y="190" class="subtitle" font-size="20">AI Developer &amp; Full-Stack Software Engineer</text>
-    <text x="44" y="218" class="mono" font-size="13.5" fill="#64748B">Architecting intelligent systems, cloud-native platforms &amp; security-driven software.</text>
+    <text x="46" y="190" class="mono" font-size="17" font-weight="600" fill="#FFD700">
+      SOFTWARE DEVELOPER · AI SECURITY &amp; FULL-STACK SYSTEMS
+    </text>
 
-    <!-- Bottom Pill Badges -->
-    <g transform="translate(44, 248)">
-      <rect x="0" y="0" width="164" height="30" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
-      <text x="16" y="19.5" class="mono" font-size="11.5" fill="#00F0FF">⚡ AI / ML Systems</text>
+    <text x="46" y="222" class="subcopy" font-size="15.5">
+      Crafting modern, accessible, and secure systems — from LLM firewalls &amp; multi-agent
+    </text>
+    <text x="46" y="245" class="subcopy" font-size="15.5">
+      incident responders to distributed cloud observability and scalable full-stack platforms.
+    </text>
 
-      <rect x="178" y="0" width="176" height="30" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
-      <text x="194" y="19.5" class="mono" font-size="11.5" fill="#A78BFA">🌐 Cloud Full-Stack</text>
+    <!-- Bottom HUD Sector Pills -->
+    <g transform="translate(46, 274)">
+      <rect x="0" y="0" width="174" height="30" rx="7" fill="#0A1428" stroke="#00D2FF" stroke-opacity="0.4" stroke-width="1"/>
+      <text x="14" y="19" class="mono" font-size="11.5" fill="#00FFFF">☀ SOLAR // FULL-STACK</text>
 
-      <rect x="368" y="0" width="198" height="30" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
-      <text x="384" y="19.5" class="mono" font-size="11.5" fill="#38BDF8">🛡️ Security Engineering</text>
+      <rect x="188" y="0" width="172" height="30" rx="7" fill="#0A1428" stroke="#BD00FF" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="202" y="19" class="mono" font-size="11.5" fill="#E9D5FF">🛰 AI &amp; LLM SECURITY</text>
+
+      <rect x="374" y="0" width="184" height="30" rx="7" fill="#0A1428" stroke="#FFD700" stroke-opacity="0.4" stroke-width="1"/>
+      <text x="388" y="19" class="mono" font-size="11.5" fill="#FFD700">🚀 CLOUD &amp; GO SYSTEMS</text>
     </g>
   </g>
 
-  <!-- Crisp Outer Neon-Glass Border -->
-  <rect x="2" y="2" width="1196" height="316" rx="18" fill="none" stroke="url(#glass-border)" stroke-width="1.5"/>
+  <!-- Outer Neon Frame -->
+  <rect x="2" y="2" width="1196" height="336" rx="18" fill="none" stroke="url(#hud-border)" stroke-width="1.5"/>
 </svg>
