@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 225" width="100%" role="img" aria-label="Planetary Tech Emission Spectrum">
+  <defs>
+    <linearGradient id="sp-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05070A"/>
+      <stop offset="100%" stop-color="#0A1122"/>
+    </linearGradient>
+    <linearGradient id="sp-border" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D2FF" stop-opacity="0.4"/>
+      <stop offset="50%" stop-color="#BD00FF" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#FFD700" stop-opacity="0.4"/>
+    </linearGradient>
+    <linearGradient id="spec-wash" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00FFFF" stop-opacity="0.06"/>
+      <stop offset="33%" stop-color="#00D2FF" stop-opacity="0.09"/>
+      <stop offset="66%" stop-color="#BD00FF" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#FFD700" stop-opacity="0.07"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono { font-family: ui-monospace, 'Cascadia Code', 'Fira Code', Menlo, monospace; }
+    .col-head { font-family: 'Segoe UI', system-ui, sans-serif; font-weight: 700; fill: #FFFFFF; }
+    .col-body { font-family: ui-monospace, 'Cascadia Code', Menlo, monospace; fill: #B3C5EF; }
+    .breathe { animation: br 4s ease-in-out infinite; }
+    .breathe2 { animation: br 4s ease-in-out 2s infinite; }
+    @keyframes br { 0%,100% { opacity: 0.95; } 50% { opacity: 0.45; } }
+  </style>
+
+  <rect x="1.5" y="1.5" width="847" height="222" rx="16" fill="url(#sp-bg)" stroke="url(#sp-border)" stroke-width="1.2"/>
+
+  <!-- Header -->
+  <text x="32" y="34" class="mono" font-size="11" fill="#00FFFF" letter-spacing="1.4">03 // PLANETARY TECH SPECTRUM</text>
+  <text x="818" y="34" text-anchor="end" class="mono" font-size="10" fill="#64748B">EMISSION LINES BY DOMAIN</text>
+
+  <!-- Spectrograph Window -->
+  <rect x="32" y="50" width="786" height="44" rx="8" fill="#030508" stroke="#1E293B" stroke-width="1"/>
+  <rect x="32" y="50" width="786" height="44" rx="8" fill="url(#spec-wash)"/>
+
+  <!-- Spectral Emission Lines (Python, JS/TS, Go, AI/LangGraph, Cloud/K8s) -->
+  <g stroke-linecap="round">
+    <!-- Cyan Band (Go / React / Cloud) -->
+    <line class="breathe" x1="68" y1="56" x2="68" y2="88" stroke="#00FFFF" stroke-width="3.5"/>
+    <line x1="84" y1="59" x2="84" y2="85" stroke="#00D2FF" stroke-width="2" opacity="0.75"/>
+    <line class="breathe2" x1="112" y1="56" x2="112" y2="88" stroke="#00FFFF" stroke-width="4"/>
+    <line x1="148" y1="60" x2="148" y2="84" stroke="#38BDF8" stroke-width="2.5" opacity="0.8"/>
+
+    <!-- Ice-Blue Band (TypeScript / JS / Next.js) -->
+    <line class="breathe" x1="230" y1="56" x2="230" y2="88" stroke="#60A5FA" stroke-width="4.5"/>
+    <line x1="252" y1="58" x2="252" y2="86" stroke="#00D2FF" stroke-width="2.5"/>
+    <line class="breathe2" x1="298" y1="55" x2="298" y2="89" stroke="#38BDF8" stroke-width="3.5"/>
+    <line x1="336" y1="60" x2="336" y2="84" stroke="#60A5FA" stroke-width="2" opacity="0.7"/>
+
+    <!-- Violet Band (AI / LangGraph / FastAPI / Security) -->
+    <line class="breathe" x1="438" y1="55" x2="438" y2="89" stroke="#BD00FF" stroke-width="4.5"/>
+    <line x1="462" y1="58" x2="462" y2="86" stroke="#A855F7" stroke-width="3"/>
+    <line class="breathe2" x1="512" y1="56" x2="512" y2="88" stroke="#E879F9" stroke-width="3.5"/>
+    <line x1="548" y1="59" x2="548" y2="85" stroke="#BD00FF" stroke-width="2" opacity="0.75"/>
+
+    <!-- Emerald / Gold Band (Python / Node / Infra) -->
+    <line class="breathe2" x1="635" y1="56" x2="635" y2="88" stroke="#10B981" stroke-width="3.5"/>
+    <line class="breathe" x1="690" y1="55" x2="690" y2="89" stroke="#FFD700" stroke-width="4.5"/>
+    <line x1="726" y1="58" x2="726" y2="86" stroke="#FBBF24" stroke-width="3"/>
+    <line class="breathe2" x1="774" y1="57" x2="774" y2="87" stroke="#F97316" stroke-width="2.5"/>
+  </g>
+
+  <!-- Divider -->
+  <line x1="32" y1="114" x2="818" y2="114" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- 3-Column Clean Architecture Breakdown -->
+  <g transform="translate(32, 140)">
+    <circle cx="5" cy="-4" r="3.5" fill="#BD00FF"/>
+    <text x="16" y="0" class="col-head" font-size="13.5">AI, ML &amp; Security</text>
+    <text x="0" y="24" class="col-body" font-size="11.5">Python · LangGraph · FastAPI</text>
+    <text x="0" y="44" class="col-body" font-size="11.5">Scikit-Learn · XGBoost · LLM Guardrails</text>
+  </g>
+
+  <g transform="translate(302, 140)">
+    <circle cx="5" cy="-4" r="3.5" fill="#00FFFF"/>
+    <text x="16" y="0" class="col-head" font-size="13.5">Frontend &amp; Platforms</text>
+    <text x="0" y="24" class="col-body" font-size="11.5">TypeScript · JavaScript · React · Next.js</text>
+    <text x="0" y="44" class="col-body" font-size="11.5">Tailwind CSS · WordPress · Tutor LMS</text>
+  </g>
+
+  <g transform="translate(572, 140)">
+    <circle cx="5" cy="-4" r="3.5" fill="#FFD700"/>
+    <text x="16" y="0" class="col-head" font-size="13.5">Backend, Go &amp; Cloud</text>
+    <text x="0" y="24" class="col-body" font-size="11.5">Go · Node.js · Express · GraphQL</text>
+    <text x="0" y="44" class="col-body" font-size="11.5">PostgreSQL · Supabase · Docker · K8s</text>
+  </g>
+</svg>

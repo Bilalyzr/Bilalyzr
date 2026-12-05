@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 290" width="100%" role="img" aria-label="Mohammed Bilal A — DVLPR Galaxy Profile">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05070A"/>
+      <stop offset="60%" stop-color="#080D1A"/>
+      <stop offset="100%" stop-color="#0C0718"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00D2FF" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#FFD700" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#BD00FF" stop-opacity="0.45"/>
+    </linearGradient>
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFBE6"/>
+      <stop offset="22%" stop-color="#FFD700" stop-opacity="0.9"/>
+      <stop offset="52%" stop-color="#00D2FF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#05070A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="armCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00FFFF" stop-opacity="0.8"/>
+      <stop offset="40%" stop-color="#00D2FF" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#00D2FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="armViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E9D5FF" stop-opacity="0.85"/>
+      <stop offset="40%" stop-color="#BD00FF" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#BD00FF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="clip">
+      <rect x="1.5" y="1.5" width="847" height="287" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .title { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; font-weight: 700; fill: #FFFFFF; letter-spacing: -0.4px; }
+    .sub { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; font-weight: 400; fill: #B3C5EF; }
+    .mono { font-family: ui-monospace, 'Cascadia Code', 'Fira Code', Menlo, monospace; }
+    .twinkle1 { animation: tw 3.4s ease-in-out infinite; }
+    .twinkle2 { animation: tw 4.6s ease-in-out 1.5s infinite; }
+    .blink { animation: bl 1.1s step-end infinite; }
+    .galaxy-drift { transform-origin: 675px 145px; animation: drift 60s linear infinite; }
+    @keyframes tw { 0%,100% { opacity: 0.95; } 50% { opacity: 0.25; } }
+    @keyframes bl { 0%,100% { opacity: 1; } 50% { opacity: 0; } }
+    @keyframes drift { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+  </style>
+
+  <g clip-path="url(#clip)">
+    <rect x="1.5" y="1.5" width="847" height="287" rx="16" fill="url(#bg)"/>
+
+    <!-- Subtle Ambient Dust Stars -->
+    <g fill="#FFFFFF">
+      <circle class="twinkle1" cx="62" cy="48" r="0.9" opacity="0.5"/>
+      <circle class="twinkle2" cx="210" cy="34" r="1.1" opacity="0.45"/>
+      <circle class="twinkle1" cx="388" cy="52" r="0.8" opacity="0.4"/>
+      <circle class="twinkle2" cx="475" cy="242" r="1" opacity="0.45"/>
+      <circle class="twinkle1" cx="132" cy="256" r="0.9" opacity="0.4"/>
+      <circle class="twinkle2" cx="810" cy="42" r="1.1" opacity="0.55"/>
+      <circle class="twinkle1" cx="818" cy="248" r="1" opacity="0.5"/>
+    </g>
+
+    <!-- Spiral Galaxy Star Map (Right Side: 29 public repos represented as stars across 4 domain arms) -->
+    <g>
+      <circle cx="675" cy="145" r="130" fill="url(#coreGlow)" opacity="0.32"/>
+
+      <!-- Elliptical Galactic Plane Rings -->
+      <ellipse cx="675" cy="145" rx="135" ry="62" transform="rotate(-18 675 145)" fill="none" stroke="#00D2FF" stroke-width="0.7" stroke-opacity="0.22"/>
+      <ellipse cx="675" cy="145" rx="95" ry="43" transform="rotate(-18 675 145)" fill="none" stroke="#BD00FF" stroke-width="0.7" stroke-opacity="0.25" stroke-dasharray="3 4"/>
+      <ellipse cx="675" cy="145" rx="54" ry="24" transform="rotate(-18 675 145)" fill="none" stroke="#FFD700" stroke-width="0.7" stroke-opacity="0.25"/>
+
+      <!-- Galactic Core -->
+      <circle cx="675" cy="145" r="18" fill="url(#coreGlow)" filter="url(#softGlow)"/>
+      <circle cx="675" cy="145" r="5" fill="#FFFBE6"/>
+
+      <!-- Spiral Arm Stars (with subtle rotation) -->
+      <g class="galaxy-drift">
+        <!-- Arm 1: AI & Guardrails (Cyan) -->
+        <circle cx="715" cy="122" r="2.2" fill="#00FFFF"/>
+        <circle cx="748" cy="108" r="1.6" fill="#B3C5EF"/>
+        <circle cx="776" cy="118" r="3" fill="url(#armCyan)" filter="url(#softGlow)"/>
+        <circle cx="776" cy="118" r="1.8" fill="#FFFFFF"/>
+        <circle cx="792" cy="142" r="1.4" fill="#00D2FF"/>
+        <circle cx="764" cy="92" r="1.2" fill="#00FFFF" opacity="0.7"/>
+
+        <!-- Arm 2: Security & Zero-Trust (Violet) -->
+        <circle cx="635" cy="168" r="2.2" fill="#BD00FF"/>
+        <circle cx="602" cy="182" r="1.6" fill="#E9D5FF"/>
+        <circle cx="574" cy="172" r="3.2" fill="url(#armViolet)" filter="url(#softGlow)"/>
+        <circle cx="574" cy="172" r="1.8" fill="#FFFFFF"/>
+        <circle cx="558" cy="148" r="1.4" fill="#BD00FF"/>
+        <circle cx="586" cy="198" r="1.2" fill="#E9D5FF" opacity="0.7"/>
+
+        <!-- Arm 3: Cloud & Go Systems (Gold) -->
+        <circle cx="696" cy="184" r="2.1" fill="#FFD700"/>
+        <circle cx="718" cy="212" r="1.5" fill="#FFF3DC"/>
+        <circle cx="688" cy="232" r="2.4" fill="#FFD700" filter="url(#softGlow)"/>
+        <circle cx="654" cy="226" r="1.3" fill="#B3C5EF"/>
+
+        <!-- Arm 4: Full-Stack & LMS (Ice Blue) -->
+        <circle cx="654" cy="106" r="2.1" fill="#00D2FF"/>
+        <circle cx="632" cy="78" r="1.5" fill="#B3C5EF"/>
+        <circle cx="662" cy="58" r="2.4" fill="#00FFFF" filter="url(#softGlow)"/>
+        <circle cx="696" cy="64" r="1.3" fill="#00D2FF"/>
+
+        <!-- Satellite Dust Nodes -->
+        <circle cx="742" cy="176" r="1.2" fill="#FFFFFF" opacity="0.65"/>
+        <circle cx="608" cy="114" r="1.2" fill="#FFFFFF" opacity="0.65"/>
+        <circle cx="730" cy="156" r="1.1" fill="#00FFFF" opacity="0.6"/>
+        <circle cx="620" cy="134" r="1.1" fill="#BD00FF" opacity="0.6"/>
+      </g>
+
+      <!-- 4-Point Diffraction Spike Stars (Pinned Flagships) -->
+      <g transform="translate(772, 108)" class="twinkle1">
+        <path d="M0,-9 L1.6,-1.6 L9,0 L1.6,1.6 L0,9 L-1.6,1.6 L-9,0 L-1.6,-1.6 Z" fill="#00FFFF"/>
+      </g>
+      <g transform="translate(578, 178)" class="twinkle2">
+        <path d="M0,-8 L1.4,-1.4 L8,0 L1.4,1.4 L0,8 L-1.4,1.4 L-8,0 L-1.4,-1.4 Z" fill="#E9D5FF"/>
+      </g>
+      <g transform="translate(692, 224)" class="twinkle1">
+        <path d="M0,-7 L1.2,-1.2 L7,0 L1.2,1.2 L0,7 L-1.2,1.2 L-7,0 L-1.2,-1.2 Z" fill="#FFD700"/>
+      </g>
+
+      <text x="675" y="268" text-anchor="middle" class="mono" font-size="9.5" fill="#64748B" letter-spacing="1.2">29 REPOSITORIES · 4 ENGINEERING ARMS</text>
+    </g>
+
+    <!-- Left Editorial Identity Block -->
+    <g transform="translate(42, 42)">
+      <!-- >_ DVLPR Pill -->
+      <rect x="0" y="0" width="212" height="26" rx="13" fill="#0A1428" stroke="#00D2FF" stroke-opacity="0.35" stroke-width="1"/>
+      <text x="14" y="17" class="mono" font-size="11" fill="#00FFFF">&gt;</text>
+      <text x="22" y="17" class="mono blink" font-size="11" fill="#FFD700">_</text>
+      <text x="34" y="17" class="mono" font-size="10.5" fill="#FFFFFF" letter-spacing="1.4">DVLPR</text>
+      <text x="82" y="17" class="mono" font-size="10" fill="#64748B">· 11.66°N, 78.14°E</text>
+
+      <!-- Name & Role -->
+      <text x="0" y="78" class="title" font-size="38">Mohammed Bilal A</text>
+      <text x="0" y="108" class="mono" font-size="13.5" fill="#00D2FF">Software Developer · AI Security &amp; Full-Stack Systems</text>
+
+      <!-- Thin Accent Line -->
+      <rect x="0" y="124" width="120" height="2" rx="1" fill="#FFD700" opacity="0.85"/>
+
+      <!-- Crisp 2-Line Bio -->
+      <text x="0" y="154" class="sub" font-size="13.5">Engineering LLM firewalls, multi-agent Kubernetes ops, and resilient</text>
+      <text x="0" y="175" class="sub" font-size="13.5">cloud platforms. Intern @ Sasha Infinity · MCA @ Sona Tech.</text>
+
+      <!-- Quote Footer -->
+      <text x="0" y="216" class="mono" font-size="11.5" fill="#94A3B8">"A problem is an opportunity to do your best."</text>
+    </g>
+  </g>
+
+  <rect x="1.5" y="1.5" width="847" height="287" rx="16" fill="none" stroke="url(#borderGrad)" stroke-width="1.2"/>
+</svg>
