@@ -9,30 +9,57 @@
 </p>
 
 <div align="center">
-  <a href="https://dvplr.netlify.app/">
-    <img src="./assets/galaxy-header.svg" width="850" alt="Mohammed Bilal A — DVLPR Galaxy Profile" />
-  </a>
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/generated/galaxy-header-mobile-light.svg">
+    <source media="(max-width: 600px)" srcset="./assets/generated/galaxy-header-mobile.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/generated/galaxy-header-light.svg">
+    <img src="./assets/generated/galaxy-header.svg" width="850" alt="Galaxy of Mohammed Bilal A: one star per repository, one arm per focus area">
+  </picture>
 </div>
-
-<br/>
-
-### `01 //` Personnel Dossier & Active Trajectory
-
-- 🛰️ **Web Developer Intern** at [**Sasha Infinity**](https://sashainfinity.com/) *(Jun 2025 – Present)* — building [**Sasha Infinity**](https://sashainfinity.com/), [**Sileos**](https://sileos.sashainfinity.com/), and [**Learn With Sasha**](https://learn.sashainfinity.com/) *(AI math tutor)*
-- 🎓 **MCA** at Sona College of Technology *(CGPA 8.3/10 · 2027)* · **BCA** *(CGPA 7.9/10)* · Salem, India (`11.66°N, 78.14°E`)
-- 🏆 **Hackathons:** Winner @ *SIF Pitch Fest 2026* · Runner-up @ *Zen Code 26* · Finalist @ *SDG Hackathon 2026* · *SIH 2025* Qualifier · Top 500 @ *Niral Thiruvizha 3.0*
-
-> **Current R&D Checkpoints**
-> - [x] Dual-layer LLM prompt-injection firewall & zero-trust proxy ([`Orthrus`](https://github.com/Bilalyzr/-Dual-Layer-Firewalls-))
-> - [x] Multi-agent Kubernetes incident remediation with HITL approval ([`KubeSentra`](https://github.com/Bilalyzr/KubeSentra-Incident-Response-Agent))
-> - [x] Offline-first 9-layer AI QA & statistical release gating ([`Proctor`](https://github.com/Bilalyzr/Proctor-Testing-Framework))
-> - [ ] Scaling distributed observability & defensive security automation
 
 <br/>
 
 <div align="center">
-  <img src="./assets/projects-constellation.svg" width="850" alt="Featured Projects Constellation Map" />
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/generated/stats-card-mobile-light.svg">
+    <source media="(max-width: 600px)" srcset="./assets/generated/stats-card-mobile.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/generated/stats-card-light.svg">
+    <img src="./assets/generated/stats-card.svg" width="850" alt="My contributions over the last year, week by week">
+  </picture>
 </div>
+
+<br/>
+
+<div align="center">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/generated/tech-stack-mobile-light.svg">
+    <source media="(max-width: 600px)" srcset="./assets/generated/tech-stack-mobile.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/generated/tech-stack-light.svg">
+    <img src="./assets/generated/tech-stack.svg" width="850" alt="The languages of my public repositories and the stack I work with">
+  </picture>
+</div>
+
+<br/>
+
+<div align="center">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/generated/projects-constellation-mobile-light.svg">
+    <source media="(max-width: 600px)" srcset="./assets/generated/projects-constellation-mobile.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/generated/projects-constellation-light.svg">
+    <img src="./assets/generated/projects-constellation.svg" width="850" alt="Featured projects constellation">
+  </picture>
+</div>
+
+<br/>
+
+<details>
+<summary><strong>More about me &amp; all pinned missions</strong></summary>
+
+<br/>
+
+- 🛰️ **Web Developer Intern** at [**Sasha Infinity**](https://sashainfinity.com/) *(Jun 2025 – Present)* — building [**Sasha Infinity**](https://sashainfinity.com/), [**Sileos**](https://sileos.sashainfinity.com/), and [**Learn With Sasha**](https://learn.sashainfinity.com/) *(AI math tutor)*
+- 🎓 **MCA** at Sona College of Technology *(CGPA 8.3/10 · 2027)* · **BCA** *(CGPA 7.9/10)* · Tamil Nadu, India (`11.66°N, 78.14°E`)
+- 🏆 **Hackathons:** Winner @ *SIF Pitch Fest 2026* · Runner-up @ *Zen Code 26* · Finalist @ *SDG Hackathon 2026* · *SIH 2025* Qualifier · Top 500 @ *Niral Thiruvizha 3.0*
 
 <br/>
 
@@ -45,47 +72,22 @@
 | [**CleanPoint**](https://github.com/Bilalyzr/CleanPoint-ransomware-recovery) | Cyber Defense | `Go` `React` `TypeScript` | Ransomware-recovery prototype selecting defensible restore points via hash verification |
 | [**UptimeX**](https://github.com/Bilalyzr/UptimeX-Monitoring-Platform) | Observability | `Go` `Distributed` | Distributed health & uptime platform isolating slow targets and self-monitoring blind spots |
 
-<br/>
-
-<div align="center">
-  <img src="./assets/tech-spectrum.svg" width="850" alt="Planetary Tech Emission Spectrum" />
-</div>
+</details>
 
 <br/>
 
-### `04 //` Orbital Telemetry
-
 <div align="center">
-  <table>
-    <tr>
-      <td align="center" width="50%">
-        <a href="https://github.com/Bilalyzr">
-          <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=Bilalyzr&show_icons=true&cache_seconds=7200&hide_border=true&bg_color=05070A&title_color=00FFFF&icon_color=FFD700&text_color=B3C5EF&border_radius=12" alt="Bilalyzr GitHub Stats" />
-        </a>
-      </td>
-      <td align="center" width="50%">
-        <a href="https://github.com/Bilalyzr">
-          <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Bilalyzr&langs_count=8&layout=compact&hide_border=true&bg_color=05070A&title_color=00FFFF&text_color=B3C5EF&border_radius=12" alt="Bilalyzr Top Languages" />
-        </a>
-      </td>
-    </tr>
-  </table>
-
-  <a href="https://github.com/Bilalyzr">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Bilalyzr&bg_color=05070A&color=B3C5EF&line=00D2FF&point=FFD700&area=true&area_color=BD00FF&hide_border=true&radius=12" width="850" alt="Bilalyzr Contribution Activity Graph" />
+  <a href="https://dvplr.netlify.app/">
+    <img src="https://img.shields.io/badge/-Portfolio-080c14?style=for-the-badge&logo=netlify&logoColor=9fbcff" alt="Portfolio"/>
+  </a>
+  <a href="mailto:althafbilal1968@gmail.com">
+    <img src="https://img.shields.io/badge/-Email-080c14?style=for-the-badge&logo=gmail&logoColor=fff3dc" alt="Email"/>
+  </a>
+  <a href="https://www.linkedin.com/in/mohammed-bilal-a-5b5656254/">
+    <img src="https://img.shields.io/badge/-LinkedIn-080c14?style=for-the-badge&logo=linkedin&logoColor=9fbcff" alt="LinkedIn"/>
   </a>
 </div>
 
-<br/>
-
 <p align="center">
-  <samp>
-    <i>"A problem is an opportunity to do your best."</i>
-    <br/><br/>
-    <a href="https://dvplr.netlify.app/">dvplr.netlify.app</a> ·
-    <a href="https://www.linkedin.com/in/mohammed-bilal-a-5b5656254/">linkedin</a> ·
-    <a href="mailto:althafbilal1968@gmail.com">althafbilal1968@gmail.com</a>
-  </samp>
-  <br/><br/>
-  <img src="https://komarev.com/ghpvc/?username=Bilalyzr&label=SIGNALS&color=00D2FF&style=flat-square" alt="Profile signals" />
+  <sub><i>Visuals generated with <a href="https://github.com/vinimlo/galaxy-profile">galaxy-profile</a> · Type in Spectral &amp; Noto Serif</i></sub>
 </p>
