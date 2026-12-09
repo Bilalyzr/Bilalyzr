@@ -53,24 +53,31 @@
 <br/>
 
 <details>
-<summary><strong>More about me &amp; all pinned missions</strong></summary>
+<summary><samp>✦ <strong>More about me &amp; all pinned missions</strong></samp></summary>
 
 <br/>
 
-- 🛰️ **Web Developer Intern** at [**Sasha Infinity**](https://sashainfinity.com/) *(Jun 2025 – Present)* — building [**Sasha Infinity**](https://sashainfinity.com/), [**Sileos**](https://sileos.sashainfinity.com/), and [**Learn With Sasha**](https://learn.sashainfinity.com/) *(AI math tutor)*
-- 🎓 **MCA** at Sona College of Technology *(CGPA 8.3/10 · 2027)* · **BCA** *(CGPA 7.9/10)* · Tamil Nadu, India (`11.66°N, 78.14°E`)
-- 🏆 **Hackathons:** Winner @ *SIF Pitch Fest 2026* · Runner-up @ *Zen Code 26* · Finalist @ *SDG Hackathon 2026* · *SIH 2025* Qualifier · Top 500 @ *Niral Thiruvizha 3.0*
+<p><samp>◈ <strong>FLIGHT LOG · OBSERVER TELEMETRY</strong></samp></p>
+
+| Telemetry | Log |
+| :--- | :--- |
+| <samp>ACTIVE ORBIT</samp> | **Web Developer Intern** at [**Sasha Infinity**](https://sashainfinity.com/) *(Jun 2025 – Present)* — building [**Sasha Infinity**](https://sashainfinity.com/), [**Sileos**](https://sileos.sashainfinity.com/), and [**Learn With Sasha**](https://learn.sashainfinity.com/) *(AI math tutor)* |
+| <samp>ACADEMY</samp> | **MCA** at Sona College of Technology *(CGPA 8.3/10 · 2027)* · **BCA** *(CGPA 7.9/10)* |
+| <samp>COORDINATES</samp> | Ground Station: Tamil Nadu, India · `11.66°N, 78.14°E` |
+| <samp>COMMENDATIONS</samp> | **Winner** @ *SIF Pitch Fest 2026* · **Runner-up** @ *Zen Code 26* · **Finalist** @ *SDG Hackathon 2026* · *SIH 2025* Qualifier · **Top 500** @ *Niral Thiruvizha 3.0* |
 
 <br/>
 
-| System | Sector | Stack | Summary |
-| :--- | :--- | :--- | :--- |
-| [**Orthrus**](https://github.com/Bilalyzr/-Dual-Layer-Firewalls-) | AI Security | `Python` `FastAPI` `Node.js` | Real-time dual-layer AI firewall blocking prompt injections, jailbreaks & RAG poisoning |
-| [**KubeSentra**](https://github.com/Bilalyzr/KubeSentra-Incident-Response-Agent) | Multi-Agent Ops | `Python` `LangGraph` `FastAPI` | Multi-agent Kubernetes incident investigation & remediation with HITL approval |
-| [**Proctor**](https://github.com/Bilalyzr/Proctor-Testing-Framework) | AI QA Engine | `Python` `Guardrails` | Offline-first 9-layer AI testing framework with statistical pass/fail gates |
-| [**ScopeGraph X**](https://github.com/Bilalyzr/ScopeGraph-X) | AppSec | `TypeScript` `Policy` | Scope-controlled vulnerability discovery with SSRF/DNS rebinding defenses |
-| [**CleanPoint**](https://github.com/Bilalyzr/CleanPoint-ransomware-recovery) | Cyber Defense | `Go` `React` `TypeScript` | Ransomware-recovery prototype selecting defensible restore points via hash verification |
-| [**UptimeX**](https://github.com/Bilalyzr/UptimeX-Monitoring-Platform) | Observability | `Go` `Distributed` | Distributed health & uptime platform isolating slow targets and self-monitoring blind spots |
+<p><samp>✦ <strong>STAR CATALOG · ALL PINNED MISSIONS</strong></samp> <sub><i>(α–γ charted in constellation above)</i></sub></p>
+
+| Star | System | Sector | Payload | Mission Brief |
+| :---: | :--- | :--- | :--- | :--- |
+| <samp>α ★</samp> | [**Orthrus**](https://github.com/Bilalyzr/-Dual-Layer-Firewalls-) | AI Security | `Python` `FastAPI` `Node.js` | Real-time dual-layer AI firewall blocking prompt injections, jailbreaks & RAG poisoning |
+| <samp>β ★</samp> | [**KubeSentra**](https://github.com/Bilalyzr/KubeSentra-Incident-Response-Agent) | Multi-Agent Ops | `Python` `LangGraph` `FastAPI` | Multi-agent Kubernetes incident investigation & remediation with HITL approval |
+| <samp>γ ★</samp> | [**UptimeX**](https://github.com/Bilalyzr/UptimeX-Monitoring-Platform) | Observability | `Go` `Distributed` | Distributed health & uptime platform isolating slow targets and self-monitoring blind spots |
+| <samp>δ ☆</samp> | [**Proctor**](https://github.com/Bilalyzr/Proctor-Testing-Framework) | AI QA Engine | `Python` `Guardrails` | Offline-first 9-layer AI testing framework with statistical pass/fail gates |
+| <samp>ε ☆</samp> | [**ScopeGraph X**](https://github.com/Bilalyzr/ScopeGraph-X) | AppSec | `TypeScript` `Policy` | Scope-controlled vulnerability discovery with SSRF/DNS rebinding defenses |
+| <samp>ζ ☆</samp> | [**CleanPoint**](https://github.com/Bilalyzr/CleanPoint-ransomware-recovery) | Cyber Defense | `Go` `React` `TypeScript` | Ransomware-recovery prototype selecting defensible restore points via hash verification |
 
 </details>
 
@@ -87,5 +94,4 @@
     <img src="https://img.shields.io/badge/-LinkedIn-080c14?style=for-the-badge&logo=linkedin&logoColor=9fbcff" alt="LinkedIn"/>
   </a>
 </div>
-
 
