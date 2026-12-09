@@ -88,6 +88,4 @@
   </a>
 </div>
 
-<p align="center">
-  <sub><i>Visuals generated with <a href="https://github.com/vinimlo/galaxy-profile">galaxy-profile</a> · Type in Spectral &amp; Noto Serif</i></sub>
-</p>
+
