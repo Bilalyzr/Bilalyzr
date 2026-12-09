@@ -85,13 +85,22 @@
 
 <div align="center">
   <a href="https://dvplr.netlify.app/">
-    <img src="https://img.shields.io/badge/-Portfolio-080c14?style=for-the-badge&logo=netlify&logoColor=9fbcff" alt="Portfolio"/>
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="./assets/generated/badge-portfolio-light.svg">
+      <img src="./assets/generated/badge-portfolio.svg" width="112" height="28" alt="Portfolio">
+    </picture>
   </a>
   <a href="mailto:althafbilal1968@gmail.com">
-    <img src="https://img.shields.io/badge/-Email-080c14?style=for-the-badge&logo=gmail&logoColor=fff3dc" alt="Email"/>
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="./assets/generated/badge-email-light.svg">
+      <img src="./assets/generated/badge-email.svg" width="84" height="28" alt="Email">
+    </picture>
   </a>
   <a href="https://www.linkedin.com/in/mohammed-bilal-a-5b5656254/">
-    <img src="https://img.shields.io/badge/-LinkedIn-080c14?style=for-the-badge&logo=linkedin&logoColor=9fbcff" alt="LinkedIn"/>
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="./assets/generated/badge-linkedin-light.svg">
+      <img src="./assets/generated/badge-linkedin.svg" width="104" height="28" alt="LinkedIn">
+    </picture>
   </a>
 </div>
 
